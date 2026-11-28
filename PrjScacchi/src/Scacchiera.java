@@ -13,22 +13,17 @@ public class Scacchiera {
         String res = "";
         for (int i = 0; i < dX; i++) {
             for (int j = 0; j < dY; j++) {
-                res += scacchiera[i][j] + " ";
+                if (scacchiera[i][j] != null) {
+                    res += scacchiera[i][j].getSimbolo() + " ";
+                } else {
+                    res += "- ";
+                }
             }
             res += "\n";
         }
         return res;
     }
 
-    private int[] cercaElemento(){
-        int i = 0;
-        int j = 0;
-        int res = -1;
-        while(i < dX && res == -1){
-            while()
-        }
-
-    }
 
 
 }
