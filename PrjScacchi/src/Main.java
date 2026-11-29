@@ -15,7 +15,7 @@ public class Main {
             griglia[1][i] = new Pedone(new Posizione(i, 1));
         }
 
-        Scacchiera s = new Scacchiera(griglia, 8, 8);
+        Scacchiera s = new Scacchiera(griglia);
         System.out.println(s.mostraScacchiera());
 
         System.out.println("Pedone (0,1) -> (0,2): " + griglia[1][0].posizioneRaggiungibile(0, 2));
