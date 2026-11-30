@@ -1,18 +1,18 @@
 public class Main {
     public static void main(String[] args) {
-        Elemento[][] griglia = new Elemento[8][8];
+        PedinaScacchi[][] griglia = new PedinaScacchi[8][8];
 
-        griglia[0][0] = new Torre(new Posizione(0, 0));
-        griglia[0][1] = new Cavallo(new Posizione(1, 0));
-        griglia[0][2] = new Alfiere(new Posizione(2, 0));
-        griglia[0][3] = new Regina(new Posizione(3, 0));
-        griglia[0][4] = new Re(new Posizione(4, 0));
-        griglia[0][5] = new Alfiere(new Posizione(5, 0));
-        griglia[0][6] = new Cavallo(new Posizione(6, 0));
-        griglia[0][7] = new Torre(new Posizione(7, 0));
+        griglia[0][0] = new Torre(new Posizione(0, 0), Colore.BIANCO);
+        griglia[0][1] = new Cavallo(new Posizione(1, 0), Colore.BIANCO);
+        griglia[0][2] = new Alfiere(new Posizione(2, 0), Colore.BIANCO);
+        griglia[0][3] = new Regina(new Posizione(3, 0), Colore.BIANCO);
+        griglia[0][4] = new Re(new Posizione(4, 0), Colore.BIANCO);
+        griglia[0][5] = new Alfiere(new Posizione(5, 0), Colore.BIANCO);
+        griglia[0][6] = new Cavallo(new Posizione(6, 0), Colore.BIANCO);
+        griglia[0][7] = new Torre(new Posizione(7, 0), Colore.BIANCO);
 
         for (int i = 0; i < 8; i++) {
-            griglia[1][i] = new Pedone(new Posizione(i, 1));
+            griglia[1][i] = new Pedone(new Posizione(i, 1), Colore.BIANCO);
         }
 
         Scacchiera s = new Scacchiera(griglia);

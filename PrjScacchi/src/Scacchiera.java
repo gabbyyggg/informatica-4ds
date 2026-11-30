@@ -1,7 +1,7 @@
 public class Scacchiera {
-    private Elemento[][] scacchiera;
+    private PedinaScacchi[][] scacchiera;
     private final int DIM = 8;
-    public Scacchiera(Elemento[][] scacchiera) {
+    public Scacchiera(PedinaScacchi[][] scacchiera) {
         this.scacchiera = scacchiera;
 
     }
@@ -11,9 +11,9 @@ public class Scacchiera {
         for (int i = 0; i < DIM; i++) {
             for (int j = 0; j < DIM; j++) {
                 if (scacchiera[i][j] != null) {
-                    res += scacchiera[i][j].getSimbolo() + " ";
+                    res+= scacchiera[i][j].getSimbolo() + "\t";
                 } else {
-                    res += "- ";
+                    res += "-\t";
                 }
             }
             res += "\n";
